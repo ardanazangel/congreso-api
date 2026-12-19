@@ -25,19 +25,19 @@
  },
  {
   "number": "1",
-  "title": "Corrección de errores de la Ley 1/2026, de 8 de abril, integral de impulso de la economía social.",
-  "type": "Leyes",
-  "publishedAt": "2026-04-08",
-  "bulletin": "88",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/l_001_2026_corr.pdf"
- },
- {
-  "number": "1",
   "title": "Ley 1/2026, de 8 de abril, integral de impulso de la economía social.",
   "type": "Leyes",
   "publishedAt": "2026-04-08",
   "bulletin": "87",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/l_001_2026.pdf"
+ },
+ {
+  "number": "1",
+  "title": "Corrección de errores de la Ley 1/2026, de 8 de abril, integral de impulso de la economía social.",
+  "type": "Leyes",
+  "publishedAt": "2026-04-08",
+  "bulletin": "88",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/l_001_2026_corr.pdf"
  },
  {
   "number": "10",
@@ -176,11 +176,59 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/l_001_2024.pdf"
  },
  {
+  "number": "46",
+  "title": "Real Decreto-ley 46/2026, de 15 de diciembre, para la revalorización de las pensiones públicas y otras medidas urgentes en materia de Seguridad Social.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-12-15",
+  "bulletin": "311",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_046_2026.pdf"
+ },
+ {
+  "number": "45",
+  "title": "Real Decreto-ley 45/2026, de 24 de noviembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje en el año 2027 y de medidas financieras para la renovación de la flota española por razones medioambientales.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-24",
+  "bulletin": "293",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_045_2026.pdf"
+ },
+ {
+  "number": "44",
+  "title": "Real Decreto-ley 44/2026, de 24 de noviembre, de contratos de créditos al consumo y de protección de los prestatarios en la cesión de carteras de créditos dudosos.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-24",
+  "bulletin": "293",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_044_2026.pdf"
+ },
+ {
+  "number": "43",
+  "title": "Real Decreto-ley 43/2026, de 24 de noviembre, por el que se prorroga para 2027 la aplicación del Impuesto sobre el margen de intereses y comisiones de determinadas entidades financieras, se adoptan medidas de naturaleza tributaria para incentivar la actividad económica llevada a cabo por los trabajadores autónomos y medidas urgentes para el impulso de la competitividad económica.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-24",
+  "bulletin": "293",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_043_2026.pdf"
+ },
+ {
+  "number": "42",
+  "title": "Real Decreto-ley 42/2026, de 24 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, y el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, en materia de adaptación y reducción de jornada, de permisos por duelo en caso de fallecimiento, de prestación de ayuda para morir y de nacimiento y cuidado del menor.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-24",
+  "bulletin": "293",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_042_2026.pdf"
+ },
+ {
   "number": "41",
   "title": "Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
   "type": "Reales decretos",
   "publishedAt": "2026-11-20",
   "bulletin": "290",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_041_2026.pdf"
+ },
+ {
+  "number": "41",
+  "title": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 41/2026, de 20 de noviembre, por el que se modifica la Ley 1/2005, de 9 de marzo, por la que se regula el régimen del comercio de derechos de emisión de gases de efecto invernadero.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-20",
+  "bulletin": "296",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_041_2026.pdf"
  },
  {
@@ -192,12 +240,36 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_040_2026.pdf"
  },
  {
+  "number": "40",
+  "title": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 40/2026, de 20 de noviembre, de medidas urgentes para el impulso de la competitividad y la soberanía tecnológica en el ámbito científico e investigador.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-20",
+  "bulletin": "296",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_040_2026_conv.pdf"
+ },
+ {
+  "number": "39",
+  "title": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; el Real Decreto 902/2020, de 13 de octubre, de igualdad retributiva entre mujeres y hombres; la Ley 3/2023, de 28 de febrero, de Empleo; y el Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-17",
+  "bulletin": "296",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_039_2026_conv.pdf"
+ },
+ {
   "number": "39",
   "title": "Real Decreto-ley 39/2026, de 17 de noviembre, por el que se modifican el texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre; el Real Decreto 902/2020, de 13 de octubre, de igualdad retributiva entre mujeres y hombres; la Ley 3/2023, de 28 de febrero, de Empleo; y el Real Decreto 723/2026, de 9 de septiembre, por el que se transpone la Directiva (UE) 2019/1152 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a unas condiciones laborales transparentes y previsibles en la Unión Europea.",
   "type": "Reales decretos",
   "publishedAt": "2026-11-17",
   "bulletin": "287",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_039_2026.pdf"
+ },
+ {
+  "number": "38",
+  "title": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 38/2026, de 17 de noviembre, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial y medidas fiscales urgentes para evitar la tributación del salario mínimo interprofesional de 2027 en el Impuesto sobre la Renta de las Personas Físicas.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-17",
+  "bulletin": "296",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_038_2026_conv.pdf"
  },
  {
   "number": "38",
@@ -214,6 +286,14 @@
   "publishedAt": "2026-11-17",
   "bulletin": "287",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_037_2026.pdf"
+ },
+ {
+  "number": "37",
+  "title": "Resolución de 26 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 37/2026, de 17 de noviembre, por el que se aprueban medidas urgentes en materia de retribuciones del personal al servicio del sector público.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-17",
+  "bulletin": "296",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_037_2026_conv.pdf"
  },
  {
   "number": "36",
@@ -233,19 +313,19 @@
  },
  {
   "number": "35",
-  "title": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-11-10",
-  "bulletin": "281",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_035_2026.pdf"
- },
- {
-  "number": "35",
   "title": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
   "type": "Reales decretos",
   "publishedAt": "2026-11-10",
   "bulletin": "289",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_035_2026_conv.pdf"
+ },
+ {
+  "number": "35",
+  "title": "Real Decreto-ley 35/2026, de 10 de noviembre, de medidas urgentes para el reconocimiento y protección a las familias monoparentales y otras medidas de apoyo a familias.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-11-10",
+  "bulletin": "281",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_035_2026.pdf"
  },
  {
   "number": "34",
@@ -265,14 +345,6 @@
  },
  {
   "number": "33",
-  "title": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-11-10",
-  "bulletin": "281",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_033_2026.pdf"
- },
- {
-  "number": "33",
   "title": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
   "type": "Reales decretos",
   "publishedAt": "2026-11-10",
@@ -280,12 +352,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_033_2026_conv.pdf"
  },
  {
-  "number": "32",
-  "title": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situaciones de emergencia.",
+  "number": "33",
+  "title": "Real Decreto-ley 33/2026, de 10 de noviembre, por el que se adoptan medidas urgentes en respuesta a los daños causados por las inundaciones y otros sucesos acaecidos entre los días 17 y 19 de octubre de 2026, como consecuencia de la Depresión Aislada en Niveles Altos (DANA), denominada Adam.",
   "type": "Reales decretos",
-  "publishedAt": "2026-11-03",
-  "bulletin": "289",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_032_2026_conv.pdf"
+  "publishedAt": "2026-11-10",
+  "bulletin": "281",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_033_2026.pdf"
  },
  {
   "number": "32",
@@ -296,12 +368,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_032_2026.pdf"
  },
  {
-  "number": "31",
-  "title": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
+  "number": "32",
+  "title": "Resolución de 18 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 32/2026, de 3 de noviembre, de ayudas a las víctimas del accidente ferroviario de Urda (Toledo) y por el que se garantiza la accesibilidad equitativa a bienes y servicios en situaciones de emergencia.",
   "type": "Reales decretos",
-  "publishedAt": "2026-10-20",
-  "bulletin": "261",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_031_2026.pdf"
+  "publishedAt": "2026-11-03",
+  "bulletin": "289",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_032_2026_conv.pdf"
  },
  {
   "number": "31",
@@ -310,6 +382,14 @@
   "publishedAt": "2026-10-20",
   "bulletin": "289",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_031_2026_conv.pdf"
+ },
+ {
+  "number": "31",
+  "title": "Real Decreto-ley 31/2026, de 20 de octubre, para la mejora de la acción protectora de la Seguridad Social y de otras normas sociales.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-10-20",
+  "bulletin": "261",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_031_2026.pdf"
  },
  {
   "number": "30",
@@ -345,19 +425,19 @@
  },
  {
   "number": "28",
-  "title": "Resolución de 12 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 28/2026, de 6 de octubre, por el que se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-10-06",
-  "bulletin": "283",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_028_2026_der.pdf"
- },
- {
-  "number": "28",
   "title": "Real Decreto-ley 28/2026, de 6 de octubre, por el que se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual.",
   "type": "Reales decretos",
   "publishedAt": "2026-10-06",
   "bulletin": "249",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_028_2026.pdf"
+ },
+ {
+  "number": "28",
+  "title": "Resolución de 12 de noviembre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 28/2026, de 6 de octubre, por el que se adoptan medidas urgentes para reforzar la estabilidad de los contratos de arrendamiento de vivienda habitual.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-10-06",
+  "bulletin": "283",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_028_2026_der.pdf"
  },
  {
   "number": "27",
@@ -377,14 +457,6 @@
  },
  {
   "number": "26",
-  "title": "Real Decreto-ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-09-29",
-  "bulletin": "241",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_026_2026.pdf"
- },
- {
-  "number": "26",
   "title": "Resolución de 2 de octubre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
   "type": "Reales decretos",
   "publishedAt": "2026-09-29",
@@ -392,12 +464,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_026_2026_der.pdf"
  },
  {
-  "number": "25",
-  "title": "Real Decreto-ley 25/2026, de 29 de septiembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+  "number": "26",
+  "title": "Real Decreto-ley 26/2026, de 29 de septiembre, por el que se adoptan medidas urgentes para la protección de la función social de la vivienda y la ampliación de la oferta de vivienda asequible.",
   "type": "Reales decretos",
   "publishedAt": "2026-09-29",
   "bulletin": "241",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_025_2026.pdf"
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_026_2026.pdf"
  },
  {
   "number": "25",
@@ -408,12 +480,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_025_2026_conv.pdf"
  },
  {
-  "number": "24",
-  "title": "Resolución de 16 de octubre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 24/2026, de 29 de septiembre, por el que se establecen medidas relacionadas con el plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
+  "number": "25",
+  "title": "Real Decreto-ley 25/2026, de 29 de septiembre, por el que se adoptan y se prorrogan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
   "type": "Reales decretos",
   "publishedAt": "2026-09-29",
-  "bulletin": "260",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_024_2026_conv.pdf"
+  "bulletin": "241",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_025_2026.pdf"
  },
  {
   "number": "24",
@@ -422,6 +494,14 @@
   "publishedAt": "2026-09-29",
   "bulletin": "241",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_024_2026.pdf"
+ },
+ {
+  "number": "24",
+  "title": "Resolución de 16 de octubre de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 24/2026, de 29 de septiembre, por el que se establecen medidas relacionadas con el plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-09-29",
+  "bulletin": "260",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_024_2026_conv.pdf"
  },
  {
   "number": "23",
@@ -489,14 +569,6 @@
  },
  {
   "number": "19",
-  "title": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes Balears.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-06-29",
-  "bulletin": "158",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_019_2026.pdf"
- },
- {
-  "number": "19",
   "title": "Resolución de 23 de julio de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes Balears.",
   "type": "Reales decretos",
   "publishedAt": "2026-06-29",
@@ -504,12 +576,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_019_2026_conv.pdf"
  },
  {
-  "number": "18",
-  "title": "Resolución de 23 de julio de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+  "number": "19",
+  "title": "Real Decreto-ley 19/2026, de 29 de junio, de medidas urgentes en materia de jubilación parcial anticipada del personal laboral de las Administraciones Públicas y de complemento de insularidad en Illes Balears.",
   "type": "Reales decretos",
   "publishedAt": "2026-06-29",
-  "bulletin": "180",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_018_2026_conv.pdf"
+  "bulletin": "158",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_019_2026.pdf"
  },
  {
   "number": "18",
@@ -520,12 +592,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_018_2026.pdf"
  },
  {
-  "number": "17",
-  "title": "Corrección de errores del Real Decreto-ley 17/2026, de 23 de junio, de medidas extraordinarias para el fortalecimiento y consolidación del Sistema para la Autonomía y Atención a la Dependencia.",
+  "number": "18",
+  "title": "Resolución de 23 de julio de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 18/2026, de 29 de junio, por el que se adoptan determinadas medidas en el marco del Plan Integral de Respuesta a la Crisis en Oriente Medio.",
   "type": "Reales decretos",
-  "publishedAt": "2026-06-23",
-  "bulletin": "166",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_017_2026_corr.pdf"
+  "publishedAt": "2026-06-29",
+  "bulletin": "180",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_018_2026_conv.pdf"
  },
  {
   "number": "17",
@@ -534,6 +606,14 @@
   "publishedAt": "2026-06-23",
   "bulletin": "172",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_017_2026_conv.pdf"
+ },
+ {
+  "number": "17",
+  "title": "Corrección de errores del Real Decreto-ley 17/2026, de 23 de junio, de medidas extraordinarias para el fortalecimiento y consolidación del Sistema para la Autonomía y Atención a la Dependencia.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-06-23",
+  "bulletin": "166",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_017_2026_corr.pdf"
  },
  {
   "number": "17",
@@ -593,19 +673,19 @@
  },
  {
   "number": "13",
-  "title": "Real Decreto-ley 13/2026, de 2 de junio, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-06-02",
-  "bulletin": "135",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_013_2026.pdf"
- },
- {
-  "number": "13",
   "title": "Resolución de 18 de junio de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 13/2026, de 2 de junio, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial.",
   "type": "Reales decretos",
   "publishedAt": "2026-06-02",
   "bulletin": "151",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_013_2026_conv.pdf"
+ },
+ {
+  "number": "13",
+  "title": "Real Decreto-ley 13/2026, de 2 de junio, por el que se adoptan medidas relativas a los recursos de los sistemas de financiación territorial.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-06-02",
+  "bulletin": "135",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_013_2026.pdf"
  },
  {
   "number": "12",
@@ -673,14 +753,6 @@
  },
  {
   "number": "8",
-  "title": "Resolución de 28 de abril de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-03-20",
-  "bulletin": "105",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_008_2026_der.pdf"
- },
- {
-  "number": "8",
   "title": "Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán.",
   "type": "Reales decretos",
   "publishedAt": "2026-03-20",
@@ -688,12 +760,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_008_2026.pdf"
  },
  {
-  "number": "7",
-  "title": "Resolución de 26 de marzo de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
+  "number": "8",
+  "title": "Resolución de 28 de abril de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 8/2026, de 20 de marzo, de medidas en el alquiler en respuesta a las consecuencias económicas y sociales de la Guerra de Irán.",
   "type": "Reales decretos",
   "publishedAt": "2026-03-20",
-  "bulletin": "77",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_007_2026_conv.pdf"
+  "bulletin": "105",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_008_2026_der.pdf"
  },
  {
   "number": "7",
@@ -712,12 +784,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_007_2026_corr.pdf"
  },
  {
-  "number": "6",
-  "title": "Resolución de 26 de marzo de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 6/2026, de 3 de marzo, por el que se modifica la Ley 20/2022, de 19 de octubre, de Memoria Democrática, sobre reconocimiento a favor de personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la Democracia.",
+  "number": "7",
+  "title": "Resolución de 26 de marzo de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 7/2026, de 20 de marzo, por el que se aprueba el Plan Integral de Respuesta a la Crisis en Oriente Medio.",
   "type": "Reales decretos",
-  "publishedAt": "2026-03-03",
+  "publishedAt": "2026-03-20",
   "bulletin": "77",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_006_2026_conv.pdf"
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_007_2026_conv.pdf"
  },
  {
   "number": "6",
@@ -726,6 +798,14 @@
   "publishedAt": "2026-03-03",
   "bulletin": "56",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_006_2026.pdf"
+ },
+ {
+  "number": "6",
+  "title": "Resolución de 26 de marzo de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 6/2026, de 3 de marzo, por el que se modifica la Ley 20/2022, de 19 de octubre, de Memoria Democrática, sobre reconocimiento a favor de personas fallecidas o con lesiones incapacitantes por su actividad en defensa y reivindicación de la Democracia.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-03-03",
+  "bulletin": "77",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_006_2026_conv.pdf"
  },
  {
   "number": "6",
@@ -745,19 +825,19 @@
  },
  {
   "number": "5",
-  "title": "Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-02-17",
-  "bulletin": "44",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_005_2026.pdf"
- },
- {
-  "number": "5",
   "title": "Corrección de errores del Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura.",
   "type": "Reales decretos",
   "publishedAt": "2026-02-17",
   "bulletin": "65",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_005_2026_corr.pdf"
+ },
+ {
+  "number": "5",
+  "title": "Real Decreto-ley 5/2026, de 17 de febrero, por el que se adoptan medidas urgentes en respuesta a los daños causados por diversos fenómenos meteorológicos adversos, de especial afectación en las comunidades autónomas de Andalucía y Extremadura.",
+  "type": "Reales decretos",
+  "publishedAt": "2026-02-17",
+  "bulletin": "44",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_005_2026.pdf"
  },
  {
   "number": "4",
@@ -793,14 +873,6 @@
  },
  {
   "number": "2",
-  "title": "Real Decreto-ley 2/2026, de 3 de febrero, por el que se adoptan medidas urgentes para hacer frente a situaciones de vulnerabilidad social, en materia tributaria y relativas a los recursos de los sistemas de financiación territorial.",
-  "type": "Reales decretos",
-  "publishedAt": "2026-02-03",
-  "bulletin": "31",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2026.pdf"
- },
- {
-  "number": "2",
   "title": "Resolución de 26 de febrero de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de derogación del Real Decreto-ley 2/2026, de 3 de febrero, por el que se adoptan medidas urgentes para hacer frente a situaciones de vulnerabilidad social, en materia tributaria y relativas a los recursos de los sistemas de financiación territorial.",
   "type": "Reales decretos",
   "publishedAt": "2026-02-03",
@@ -808,12 +880,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2026_derog.pdf"
  },
  {
-  "number": "1",
-  "title": "Corrección de errores del Real Decreto-ley 1/2026, de 27 de enero, de ayudas a las víctimas de los accidentes ferroviarios de Adamuz (Córdoba) y Gélida (Barcelona).",
+  "number": "2",
+  "title": "Real Decreto-ley 2/2026, de 3 de febrero, por el que se adoptan medidas urgentes para hacer frente a situaciones de vulnerabilidad social, en materia tributaria y relativas a los recursos de los sistemas de financiación territorial.",
   "type": "Reales decretos",
-  "publishedAt": "2026-01-27",
-  "bulletin": "38",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_001_2026_corr.pdf"
+  "publishedAt": "2026-02-03",
+  "bulletin": "31",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2026.pdf"
  },
  {
   "number": "1",
@@ -825,6 +897,14 @@
  },
  {
   "number": "1",
+  "title": "Corrección de errores del Real Decreto-ley 1/2026, de 27 de enero, de ayudas a las víctimas de los accidentes ferroviarios de Adamuz (Córdoba) y Gélida (Barcelona).",
+  "type": "Reales decretos",
+  "publishedAt": "2026-01-27",
+  "bulletin": "38",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_001_2026_corr.pdf"
+ },
+ {
+  "number": "1",
   "title": "Resolución de 26 de febrero de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 1/2026, de 27 de enero, de ayudas a las víctimas de los accidentes ferroviarios de Adamuz (Córdoba) y Gélida (Barcelona).",
   "type": "Reales decretos",
   "publishedAt": "2026-01-27",
@@ -833,19 +913,19 @@
  },
  {
   "number": "17",
-  "title": "Resolución de 27 de enero de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 17/2025, de 23 de diciembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje.",
-  "type": "Reales decretos",
-  "publishedAt": "2025-12-23",
-  "bulletin": "25",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_017_2025_conv.pdf"
- },
- {
-  "number": "17",
   "title": "Real Decreto-ley 17/2025, de 23 de diciembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje.",
   "type": "Reales decretos",
   "publishedAt": "2025-12-23",
   "bulletin": "309",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_017_2025.pdf"
+ },
+ {
+  "number": "17",
+  "title": "Resolución de 27 de enero de 2026, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 17/2025, de 23 de diciembre, de medidas de promoción del uso del transporte público mediante la bonificación de abonos y títulos multiviaje.",
+  "type": "Reales decretos",
+  "publishedAt": "2025-12-23",
+  "bulletin": "25",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_017_2025_conv.pdf"
  },
  {
   "number": "16",
@@ -865,19 +945,19 @@
  },
  {
   "number": "15",
-  "title": "Real Decreto-ley 15/2025, de 2 de diciembre, por el que se adoptan medidas urgentes para favorecer la actividad inversora de las entidades locales y de las comunidades autónomas, y por el que se modifica el Real Decreto 1007/2023, de 5 de diciembre, por el que se aprueba el Reglamento que establece los requisitos que deben adoptar los sistemas y programas informáticos o electrónicos que soporten los pr",
-  "type": "Reales decretos",
-  "publishedAt": "2025-12-02",
-  "bulletin": "290",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_015_2025.pdf"
- },
- {
-  "number": "15",
   "title": "Resolución de 11 de diciembre de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 15/2025, de 2 de diciembre, por el que se adoptan medidas urgentes para favorecer la actividad inversora de las entidades locales y de las comunidades autónomas, y por el que se modifica el Real Decreto 1007/2023, de 5 de diciembre, por el que se aprueba el Reglamento que establece los requisitos que deben adoptar los sistemas y programas informáticos o electrónicos que soporten los procesos de facturación de empresarios y profesionales, y la estandarización de formatos de los registros de facturación.",
   "type": "Reales decretos",
   "publishedAt": "2025-12-02",
   "bulletin": "301",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_015_2025_conv.pdf"
+ },
+ {
+  "number": "15",
+  "title": "Real Decreto-ley 15/2025, de 2 de diciembre, por el que se adoptan medidas urgentes para favorecer la actividad inversora de las entidades locales y de las comunidades autónomas, y por el que se modifica el Real Decreto 1007/2023, de 5 de diciembre, por el que se aprueba el Reglamento que establece los requisitos que deben adoptar los sistemas y programas informáticos o electrónicos que soporten los pr",
+  "type": "Reales decretos",
+  "publishedAt": "2025-12-02",
+  "bulletin": "290",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_015_2025.pdf"
  },
  {
   "number": "14",
@@ -913,14 +993,6 @@
  },
  {
   "number": "12",
-  "title": "Real Decreto-ley 12/2025, de 28 de octubre, por el que se adoptan medidas urgentes de reactivación, refuerzo y prevención en el marco del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
-  "type": "Reales decretos",
-  "publishedAt": "2025-10-28",
-  "bulletin": "260",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_012_2025.pdf"
- },
- {
-  "number": "12",
   "title": "Resolución de 27 de noviembre de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 12/2025, de 28 de octubre, por el que se adoptan medidas urgentes de reactivación, refuerzo y prevención en el marco del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
   "type": "Reales decretos",
   "publishedAt": "2025-10-28",
@@ -928,12 +1000,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_012_2025_conv.pdf"
  },
  {
-  "number": "11",
-  "title": "Real Decreto-ley 11/2025, de 21 de octubre, por el que se establecen medidas para el fortalecimiento del Sistema para la Autonomía y Atención a la Dependencia y cumplir con las obligaciones establecidas en la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de las personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible.",
+  "number": "12",
+  "title": "Real Decreto-ley 12/2025, de 28 de octubre, por el que se adoptan medidas urgentes de reactivación, refuerzo y prevención en el marco del Plan de respuesta inmediata, reconstrucción y relanzamiento frente a los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
   "type": "Reales decretos",
-  "publishedAt": "2025-10-21",
-  "bulletin": "254",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_011_2025.pdf"
+  "publishedAt": "2025-10-28",
+  "bulletin": "260",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_012_2025.pdf"
  },
  {
   "number": "11",
@@ -942,6 +1014,14 @@
   "publishedAt": "2025-10-21",
   "bulletin": "281",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_011_2025_conv.pdf"
+ },
+ {
+  "number": "11",
+  "title": "Real Decreto-ley 11/2025, de 21 de octubre, por el que se establecen medidas para el fortalecimiento del Sistema para la Autonomía y Atención a la Dependencia y cumplir con las obligaciones establecidas en la Ley 3/2024, de 30 de octubre, para mejorar la calidad de vida de las personas con Esclerosis Lateral Amiotrófica y otras enfermedades o procesos de alta complejidad y curso irreversible.",
+  "type": "Reales decretos",
+  "publishedAt": "2025-10-21",
+  "bulletin": "254",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_011_2025.pdf"
  },
  {
   "number": "10",
@@ -961,14 +1041,6 @@
  },
  {
   "number": "9",
-  "title": "Resolución de 9 de septiembre de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, y el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
-  "type": "Reales decretos",
-  "publishedAt": "2025-07-29",
-  "bulletin": "219",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_009_2025_conv.pdf"
- },
- {
-  "number": "9",
   "title": "Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, y el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
   "type": "Reales decretos",
   "publishedAt": "2025-07-29",
@@ -976,12 +1048,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_009_2025.pdf"
  },
  {
-  "number": "8",
-  "title": "Real Decreto-ley 8/2025, de 8 de julio, por el que se declaran diversas iniciativas y programas como acontecimientos de excepcional interés público.",
+  "number": "9",
+  "title": "Resolución de 9 de septiembre de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 9/2025, de 29 de julio, por el que se amplía el permiso de nacimiento y cuidado, mediante la modificación del texto refundido de la Ley del Estatuto de los Trabajadores, aprobado por el Real Decreto Legislativo 2/2015, de 23 de octubre, el texto refundido de la Ley del Estatuto Básico del Empleado Público, aprobado por el Real Decreto Legislativo 5/2015, de 30 de octubre, y el texto refundido de la Ley General de la Seguridad Social, aprobado por el Real Decreto Legislativo 8/2015, de 30 de octubre, para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
   "type": "Reales decretos",
-  "publishedAt": "2025-07-08",
-  "bulletin": "164",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_008_2025.pdf"
+  "publishedAt": "2025-07-29",
+  "bulletin": "219",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_009_2025_conv.pdf"
  },
  {
   "number": "8",
@@ -990,6 +1062,14 @@
   "publishedAt": "2025-07-08",
   "bulletin": "177",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_008_2025_conv.pdf"
+ },
+ {
+  "number": "8",
+  "title": "Real Decreto-ley 8/2025, de 8 de julio, por el que se declaran diversas iniciativas y programas como acontecimientos de excepcional interés público.",
+  "type": "Reales decretos",
+  "publishedAt": "2025-07-08",
+  "bulletin": "164",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_008_2025.pdf"
  },
  {
   "number": "7",
@@ -1065,6 +1145,14 @@
  },
  {
   "number": "3",
+  "title": "Resolución de 10 de abril de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 3/2025, de 1 de abril, por el que se establece el programa de incentivos ligados a la movilidad eléctrica (MOVES III) para el año 2025.",
+  "type": "Reales decretos",
+  "publishedAt": "2025-04-01",
+  "bulletin": "89",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_003_2025_conv.pdf"
+ },
+ {
+  "number": "3",
   "title": "Corrección de errores del Real Decreto-ley 3/2025, de 1 de abril, por el que se establece el programa de incentivos ligados a la movilidad eléctrica (MOVES III) para el año 2025.",
   "type": "Reales decretos",
   "publishedAt": "2025-04-01",
@@ -1080,12 +1168,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_003_2025.pdf"
  },
  {
-  "number": "3",
-  "title": "Resolución de 10 de abril de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 3/2025, de 1 de abril, por el que se establece el programa de incentivos ligados a la movilidad eléctrica (MOVES III) para el año 2025.",
+  "number": "2",
+  "title": "Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban medidas urgentes para la garantía del interés superior de la infancia y la adolescencia ante situaciones de contingencias migratorias extraordinarias.",
   "type": "Reales decretos",
-  "publishedAt": "2025-04-01",
-  "bulletin": "89",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_003_2025_conv.pdf"
+  "publishedAt": "2025-03-18",
+  "bulletin": "67",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2025.pdf"
  },
  {
   "number": "2",
@@ -1096,12 +1184,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2025_conv.pdf"
  },
  {
-  "number": "2",
-  "title": "Real Decreto-ley 2/2025, de 18 de marzo, por el que se aprueban medidas urgentes para la garantía del interés superior de la infancia y la adolescencia ante situaciones de contingencias migratorias extraordinarias.",
+  "number": "1",
+  "title": "Resolución de 12 de febrero de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 1/2025, de 28 de enero, por el que se aprueban medidas urgentes en materia económica, de transporte, de Seguridad Social, y para hacer frente a situaciones de vulnerabilidad",
   "type": "Reales decretos",
-  "publishedAt": "2025-03-18",
-  "bulletin": "67",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2025.pdf"
+  "publishedAt": "2025-01-28",
+  "bulletin": "40",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_001_2025_conv.pdf"
  },
  {
   "number": "1",
@@ -1112,12 +1200,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_001_2025.pdf"
  },
  {
-  "number": "1",
-  "title": "Resolución de 12 de febrero de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 1/2025, de 28 de enero, por el que se aprueban medidas urgentes en materia económica, de transporte, de Seguridad Social, y para hacer frente a situaciones de vulnerabilidad",
+  "number": "11",
+  "title": "Resolución de 22 de enero de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 11/2024, de 23 de diciembre, para la mejora de la compatibilidad de la pensión de jubilación con el trabajo.",
   "type": "Reales decretos",
-  "publishedAt": "2025-01-28",
-  "bulletin": "40",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_001_2025_conv.pdf"
+  "publishedAt": "2024-12-23",
+  "bulletin": "20",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_011_2024_conv.pdf"
  },
  {
   "number": "11",
@@ -1126,14 +1214,6 @@
   "publishedAt": "2024-12-23",
   "bulletin": "309",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_011_2024.pdf"
- },
- {
-  "number": "11",
-  "title": "Resolución de 22 de enero de 2025, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 11/2024, de 23 de diciembre, para la mejora de la compatibilidad de la pensión de jubilación con el trabajo.",
-  "type": "Reales decretos",
-  "publishedAt": "2024-12-23",
-  "bulletin": "20",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_011_2024_conv.pdf"
  },
  {
   "number": "10",
@@ -1153,6 +1233,14 @@
  },
  {
   "number": "9",
+  "title": "Corrección de errores del Real Decreto-ley 9/2024, de 23 de diciembre, por el que se adoptan medidas urgentes en materia económica, tributaria, de transporte y de Seguridad Social, y se prorrogan determinadas medidas para hacer frente a situaciones de vulnerabilidad social.",
+  "type": "Reales decretos",
+  "publishedAt": "2024-12-23",
+  "bulletin": "19",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_009_2024_corr.pdf"
+ },
+ {
+  "number": "9",
   "title": "Real Decreto-ley 9/2024, de 23 de diciembre, por el que se adoptan medidas urgentes en materia económica, tributaria, de transporte, y de Seguridad Social, y se prorrogan determinadas medidas para hacer frente a situaciones de vulnerabilidad social.",
   "type": "Reales decretos",
   "publishedAt": "2024-12-23",
@@ -1166,14 +1254,6 @@
   "publishedAt": "2024-12-23",
   "bulletin": "20",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_009_2024_derog.pdf"
- },
- {
-  "number": "9",
-  "title": "Corrección de errores del Real Decreto-ley 9/2024, de 23 de diciembre, por el que se adoptan medidas urgentes en materia económica, tributaria, de transporte y de Seguridad Social, y se prorrogan determinadas medidas para hacer frente a situaciones de vulnerabilidad social.",
-  "type": "Reales decretos",
-  "publishedAt": "2024-12-23",
-  "bulletin": "19",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_009_2024_corr.pdf"
  },
  {
   "number": "8",
@@ -1209,14 +1289,6 @@
  },
  {
   "number": "6",
-  "title": "Resolución de 21 de noviembre de 2024, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
-  "type": "Reales decretos",
-  "publishedAt": "2024-11-05",
-  "bulletin": "288",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_006_2024_conv.pdf"
- },
- {
-  "number": "6",
   "title": "Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
   "type": "Reales decretos",
   "publishedAt": "2024-11-05",
@@ -1232,12 +1304,12 @@
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_006_2024_corr.pdf"
  },
  {
-  "number": "5",
-  "title": "Real Decreto-ley 5/2024, de 22 de octubre, por el que se modifica la Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal, para adoptar medidas urgentes relativas al régimen jurídico aplicable a la Corporación RTVE.",
+  "number": "6",
+  "title": "Resolución de 21 de noviembre de 2024, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 6/2024, de 5 de noviembre, por el que se adoptan medidas urgentes de respuesta ante los daños causados por la Depresión Aislada en Niveles Altos (DANA) en diferentes municipios entre el 28 de octubre y el 4 de noviembre de 2024.",
   "type": "Reales decretos",
-  "publishedAt": "2024-10-22",
-  "bulletin": "256",
-  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_005_2024.pdf"
+  "publishedAt": "2024-11-05",
+  "bulletin": "288",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_006_2024_conv.pdf"
  },
  {
   "number": "5",
@@ -1246,6 +1318,14 @@
   "publishedAt": "2024-10-22",
   "bulletin": "264",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_005_2024_conv.pdf"
+ },
+ {
+  "number": "5",
+  "title": "Real Decreto-ley 5/2024, de 22 de octubre, por el que se modifica la Ley 17/2006, de 5 de junio, de la radio y la televisión de titularidad estatal, para adoptar medidas urgentes relativas al régimen jurídico aplicable a la Corporación RTVE.",
+  "type": "Reales decretos",
+  "publishedAt": "2024-10-22",
+  "bulletin": "256",
+  "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_005_2024.pdf"
  },
  {
   "number": "4",
@@ -1289,10 +1369,10 @@
  },
  {
   "number": "2",
-  "title": "Corrección de errores del Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo, y para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
+  "title": "Resolución de 20 de junio de 2024, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo, y para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
   "type": "Reales decretos",
   "publishedAt": "2024-05-21",
-  "bulletin": "139",
+  "bulletin": "155",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2024_corr.pdf"
  },
  {
@@ -1305,10 +1385,10 @@
  },
  {
   "number": "2",
-  "title": "Resolución de 20 de junio de 2024, del Congreso de los Diputados, por la que se ordena la publicación del Acuerdo de convalidación del Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo, y para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
+  "title": "Corrección de errores del Real Decreto-ley 2/2024, de 21 de mayo, por el que se adoptan medidas urgentes para la simplificación y mejora del nivel asistencial de la protección por desempleo, y para completar la transposición de la Directiva (UE) 2019/1158 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, relativa a la conciliación de la vida familiar y la vida profesional de los progenitores y los cuidadores, y por la que se deroga la Directiva 2010/18/UE del Consejo.",
   "type": "Reales decretos",
   "publishedAt": "2024-05-21",
-  "bulletin": "155",
+  "bulletin": "139",
   "pdf": "https://www.congreso.es/constitucion/ficheros/leyes_espa/rdl_002_2024_corr.pdf"
  },
  {

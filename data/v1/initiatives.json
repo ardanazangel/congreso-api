@@ -3098,7 +3098,8 @@
   "result": "Caducado 04/11/2026",
   "committee": null,
   "bocg": [
-   "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-259-1.PDF#page=1"
+   "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-259-1.PDF#page=1",
+   "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/D/BOCG-15-D-610.PDF#page=71"
   ],
   "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000216"
  },
@@ -8441,14 +8442,7 @@
   "committee": null,
   "bocg": [
    "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-66-1.PDF#page=1",
-   "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-66-2.PDF#page=1",
-   "https://www.congreso.es/public_oficiales/L15/SEN/BOCG/2025/BOCG_D_15_254_2283.PDF",
-   "https://www.congreso.es/public_oficiales/L15/SEN/BOCG/2025/BOCG_D_15_254_2298.PDF",
-   "https://www.congreso.es/public_oficiales/L15/SEN/BOCG/2025/BOCG_D_15_262_2417.PDF",
-   "https://www.congreso.es/public_oficiales/L15/SEN/BOCG/2025/BOCG_D_15_269_2440.PDF",
-   "https://www.congreso.es/public_oficiales/L15/SEN/BOCG/2025/BOCG_D_15_269_2476.PDF",
-   "https://www.congreso.es/public_oficiales/L15/SEN/BOCG/2025/BOCG_D_15_275_2525.PDF",
-   "https://www.congreso.es/public_oficiales/L15/SEN/BOCG/2025/BOCG_D_15_275_2534.PDF"
+   "https://www.congreso.es/public_oficiales/L15/CONG/BOCG/B/BOCG-15-B-66-2.PDF#page=1"
   ],
   "url": "https://www.congreso.es/busqueda-de-iniciativas?p_p_id=iniciativas&p_p_lifecycle=0&p_p_state=normal&p_p_mode=view&_iniciativas_mode=mostrarDetalle&_iniciativas_legislatura=XV&_iniciativas_id=122/000056"
  },
